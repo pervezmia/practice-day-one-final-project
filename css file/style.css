@@ -1,0 +1,17 @@
+.first-header{
+    background-image: url(../image/lily.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1100px;
+    height: 600px;
+    border: 10px solid goldenrod;
+    border-radius: 10px;
+    padding: 10px;
+}
+.first-header h1{
+    color: wheat;
+    font-style: italic;
+}
+.first-header p{
+    color: rgb(207, 255, 74);
+}
